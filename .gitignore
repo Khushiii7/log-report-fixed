@@ -1,0 +1,4 @@
+_verifier_run_logs/
+__pycache__/
+*.pyc
+.DS_Store
